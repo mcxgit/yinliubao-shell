@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>群二维码</title>
+<style>
+html,body{margin:0;background:#fff}
+body.qun-card{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;
+  justify-content:flex-start;padding:16px 16px 24px;box-sizing:border-box;overflow-y:auto;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;color:#111}
+#title{font-size:17px;font-weight:600;margin:4px 0 14px;text-align:center}
+#qr{width:100%;max-width:420px;margin:0 auto;line-height:0;box-sizing:border-box;display:flex;
+  align-items:center;justify-content:center}
+#ph{width:100%;max-width:420px;display:flex;align-items:center;justify-content:center;font-size:14px;
+  color:#bbb;line-height:1.6;min-height:200px}
+#img{display:block;width:100%;height:auto;object-fit:contain}
+#err{display:none;margin-top:16px;font-size:14px;color:#c00;text-align:center}
+#kf{display:none;margin-top:14px;font-size:14px;color:#1a73e8;text-decoration:none}
+body.is-error #ph{display:none}
+body.is-error #err{display:block}
+</style>
+</head>
+<body class="qun-card is-loading">
+<div id="title"></div>
+<div id="qr"><span id="ph">加载中</span></div>
+<div id="err">二维码暂时取不到，点这里重试</div>
+<a id="kf" href="javascript:void(0)">联系客服</a>
+
+<script>
+// 部署时填主站 origin（不带尾斜杠），例如 https://example.com；不写死在模板里。
+var API_BASE = 'https://ll.lamianrc.com';
+
+(function(){
+  function hideWx(){
+    try{
+      if(window.WeixinJSBridge && WeixinJSBridge.call){
+        WeixinJSBridge.call('hideOptionMenu');
+        WeixinJSBridge.call('hideToolbar');
+      }
+    }catch(e){}
+  }
+  if(typeof WeixinJSBridge !== 'undefined'){ hideWx(); }
+  else if(document.addEventListener){ document.addEventListener('WeixinJSBridgeReady', hideWx, false); }
+  setTimeout(hideWx, 600);
+
+  function qs(name){
+    var m = location.search.match(new RegExp('[?&]' + name + '=([^&]*)'));
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+
+  var body = document.body, img = document.getElementById('img'), ph = document.getElementById('ph'),
+      err = document.getElementById('err'), kf = document.getElementById('kf'),
+      titleEl = document.getElementById('title');
+  var e = qs('e');
+
+  function fail(msg){
+    body.classList.remove('is-loading'); body.classList.add('is-error');
+    if(msg){ err.textContent = msg; }
+    err.onclick = function(){ location.reload(); };
+  }
+  function ready(data){
+    body.classList.remove('is-loading'); body.classList.add('is-ready');
+    ph.style.display = 'none';
+    if(data.title){ titleEl.textContent = data.title; }
+    if(data.imgSrc){ img.src = data.imgSrc; }
+    if(data.codeId){ try{ localStorage.setItem('ylb_code_' + e, String(data.codeId)); }catch(x){} }
+    if(data.kf){ kf.style.display = 'inline-block'; kf.href = data.kf; }
+  }
+
+  if(!e){ fail('链接缺少群参数'); return; }
+
+  var t = '';
+  try{ t = localStorage.getItem('ylb_code_' + e) || ''; }catch(x){}
+
+  var done = false;
+  var timer = setTimeout(function(){ if(!done){ fail('图片加载较慢，点这里重试'); } }, 8000);
+
+  var url = API_BASE + '/fh/pub_pick.php?e=' + encodeURIComponent(e) + '&t=' + encodeURIComponent(t);
+  fetch(url, {cache:'no-store', referrerPolicy:'no-referrer'})
+    .then(function(res){ return res.json(); })
+    .then(function(data){
+      if(done){ return; }
+      done = true; clearTimeout(timer);
+      if(data && data.code === 0){ ready(data); }
+      else{ fail((data && data.msg) || '暂无可用二维码'); }
+    })
+    .catch(function(){
+      if(done){ return; }
+      done = true; clearTimeout(timer);
+      fail('图片加载较慢，点这里重试');
+    });
+})();
+</script>
+</body>
+</html>
