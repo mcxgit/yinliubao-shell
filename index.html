@@ -24,7 +24,7 @@ body.is-error #err{display:block}
 </head>
 <body class="qun-card is-loading">
 <div id="title"></div>
-<div id="qr"><span id="ph">加载中</span></div>
+<div id="qr"><span id="ph">加载中</span><img id="img" alt="群二维码" style="display:none"></div>
 <div id="err">二维码暂时取不到，点这里重试</div>
 <a id="kf" href="javascript:void(0)">联系客服</a>
 
@@ -64,7 +64,7 @@ var API_BASE = 'https://ll.lamianrc.com';
     body.classList.remove('is-loading'); body.classList.add('is-ready');
     ph.style.display = 'none';
     if(data.title){ titleEl.textContent = data.title; }
-    if(data.imgSrc){ img.src = data.imgSrc; }
+    if(data.imgSrc){ img.src = data.imgSrc; img.style.display = 'block'; }
     if(data.codeId){ try{ localStorage.setItem('ylb_code_' + e, String(data.codeId)); }catch(x){} }
     if(data.kf){ kf.style.display = 'inline-block'; kf.href = data.kf; }
   }
