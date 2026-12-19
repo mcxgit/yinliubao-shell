@@ -1,0 +1,105 @@
+{
+ "code": 0,
+ "generated": 1797689158,
+ "quns": [
+  {
+   "qun": {
+    "id": 101879,
+    "key": "sXlCk",
+    "title": "四川拉面交流群",
+    "kf": ""
+   },
+   "codes": [
+    {
+     "codeId": 1,
+     "img": "qun/101879/20261219-1-card.webp",
+     "hits": 35,
+     "cap": 195,
+     "remain": 160,
+     "alive": true
+    },
+    {
+     "codeId": 2,
+     "img": "qun/101879/20261219-2-card.webp",
+     "hits": 35,
+     "cap": 195,
+     "remain": 160,
+     "alive": true
+    },
+    {
+     "codeId": 3,
+     "img": "qun/101879/20261219-3-card.webp",
+     "hits": 35,
+     "cap": 195,
+     "remain": 160,
+     "alive": true
+    },
+    {
+     "codeId": 4,
+     "img": "qun/101879/20261219-4-card.webp",
+     "hits": 34,
+     "cap": 195,
+     "remain": 161,
+     "alive": true
+    },
+    {
+     "codeId": 5,
+     "img": "qun/101879/20261219-5-card.webp",
+     "hits": 34,
+     "cap": 195,
+     "remain": 161,
+     "alive": true
+    }
+   ],
+   "slots": [
+    {
+     "slot": "sXlCk-ab4w7",
+     "codeId": 1,
+     "status": 1
+    },
+    {
+     "slot": "sXlCk-h68yf",
+     "codeId": 2,
+     "status": 1
+    },
+    {
+     "slot": "sXlCk-5xea4",
+     "codeId": 3,
+     "status": 1
+    },
+    {
+     "slot": "sXlCk-5m6w2",
+     "codeId": 4,
+     "status": 1
+    },
+    {
+     "slot": "sXlCk-xxcfv",
+     "codeId": 5,
+     "status": 1
+    }
+   ],
+   "hosts": [
+    {
+     "url": "https://daagpsf0g1h9g.cfc-execute.bj.baidubce.com/sXlCk?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://daagpsf0g1h9g.cfc-execute.bj.baidubce.com/sXlCk-2?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://daagpsf0g1h9g.cfc-execute.bj.baidubce.com/sXlCk-3?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://1mn96r5mx4c95-env-1a3vp0qNTB.service.douyincloud.run/sXlCk?m=1",
+     "status": 1,
+     "fail": 0
+    }
+   ]
+  }
+ ]
+}
