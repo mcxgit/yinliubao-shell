@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797753906,
+ "generated": 1797754140,
  "quns": [
   {
    "qun": {
@@ -142,6 +142,12 @@
      "fail": 0
     }
    ]
+  }
+ ],
+ "fallback": [
+  {
+   "alt": "本地拉面群公众号",
+   "path": "misc/fallback/20261220-933f4b3b.png"
   }
  ]
 }
