@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797754207,
+ "generated": 1797754507,
  "quns": [
   {
    "qun": {
@@ -13,41 +13,41 @@
     {
      "codeId": 1,
      "img": "qun/101879/20261219-1-card.webp",
-     "hits": 120,
+     "hits": 121,
      "cap": 195,
-     "remain": 75,
+     "remain": 74,
      "alive": true
     },
     {
      "codeId": 2,
      "img": "qun/101879/20261219-2-card.webp",
-     "hits": 120,
+     "hits": 121,
      "cap": 195,
-     "remain": 75,
+     "remain": 74,
      "alive": true
     },
     {
      "codeId": 3,
      "img": "qun/101879/20261219-3-card.webp",
-     "hits": 120,
+     "hits": 121,
      "cap": 195,
-     "remain": 75,
+     "remain": 74,
      "alive": true
     },
     {
      "codeId": 4,
      "img": "qun/101879/20261219-4-card.webp",
-     "hits": 120,
+     "hits": 121,
      "cap": 195,
-     "remain": 75,
+     "remain": 74,
      "alive": true
     },
     {
      "codeId": 5,
      "img": "qun/101879/20261219-5-card.webp",
-     "hits": 119,
+     "hits": 121,
      "cap": 195,
-     "remain": 76,
+     "remain": 74,
      "alive": true
     }
    ],
