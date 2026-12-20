@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797708004,
+ "generated": 1797726332,
  "quns": [
   {
    "qun": {
@@ -13,41 +13,41 @@
     {
      "codeId": 1,
      "img": "qun/101879/20261219-1-card.webp",
-     "hits": 57,
+     "hits": 77,
      "cap": 195,
-     "remain": 138,
+     "remain": 118,
      "alive": true
     },
     {
      "codeId": 2,
      "img": "qun/101879/20261219-2-card.webp",
-     "hits": 60,
+     "hits": 76,
      "cap": 195,
-     "remain": 135,
+     "remain": 119,
      "alive": true
     },
     {
      "codeId": 3,
      "img": "qun/101879/20261219-3-card.webp",
-     "hits": 56,
+     "hits": 76,
      "cap": 195,
-     "remain": 139,
+     "remain": 119,
      "alive": true
     },
     {
      "codeId": 4,
      "img": "qun/101879/20261219-4-card.webp",
-     "hits": 56,
+     "hits": 76,
      "cap": 195,
-     "remain": 139,
+     "remain": 119,
      "alive": true
     },
     {
      "codeId": 5,
      "img": "qun/101879/20261219-5-card.webp",
-     "hits": 56,
+     "hits": 76,
      "cap": 195,
-     "remain": 139,
+     "remain": 119,
      "alive": true
     }
    ],
@@ -96,6 +96,16 @@
     },
     {
      "url": "https://1mn96r5mx4c95-env-1a3vp0qNTB.service.douyincloud.run/sXlCk?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://1mnabnnke1oh0-env-1a3vp0qNTB.service.douyincloud.run/sXlCk?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://1mncfnfydrw2q-env-1a3vp0qNTB.service.douyincloud.run/sXlCk?m=1",
      "status": 1,
      "fail": 0
     }
