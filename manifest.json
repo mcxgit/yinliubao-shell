@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797753006,
+ "generated": 1797753306,
  "quns": [
   {
    "qun": {
@@ -13,41 +13,41 @@
     {
      "codeId": 1,
      "img": "qun/101879/20261219-1-card.webp",
+     "hits": 118,
+     "cap": 195,
+     "remain": 77,
+     "alive": true
+    },
+    {
+     "codeId": 2,
+     "img": "qun/101879/20261219-2-card.webp",
+     "hits": 118,
+     "cap": 195,
+     "remain": 77,
+     "alive": true
+    },
+    {
+     "codeId": 3,
+     "img": "qun/101879/20261219-3-card.webp",
      "hits": 117,
      "cap": 195,
      "remain": 78,
      "alive": true
     },
     {
-     "codeId": 2,
-     "img": "qun/101879/20261219-2-card.webp",
-     "hits": 116,
-     "cap": 195,
-     "remain": 79,
-     "alive": true
-    },
-    {
-     "codeId": 3,
-     "img": "qun/101879/20261219-3-card.webp",
-     "hits": 116,
-     "cap": 195,
-     "remain": 79,
-     "alive": true
-    },
-    {
      "codeId": 4,
      "img": "qun/101879/20261219-4-card.webp",
-     "hits": 116,
+     "hits": 117,
      "cap": 195,
-     "remain": 79,
+     "remain": 78,
      "alive": true
     },
     {
      "codeId": 5,
      "img": "qun/101879/20261219-5-card.webp",
-     "hits": 116,
+     "hits": 117,
      "cap": 195,
-     "remain": 79,
+     "remain": 78,
      "alive": true
     }
    ],
@@ -120,7 +120,28 @@
    },
    "codes": [],
    "slots": [],
-   "hosts": []
+   "hosts": [
+    {
+     "url": "https://daagpsf0g1h9g.cfc-execute.bj.baidubce.com/sJd2oT?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://1mn96r5mx4c95-env-1a3vp0qNTB.service.douyincloud.run/sJd2oT?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://1mnabnnke1oh0-env-1a3vp0qNTB.service.douyincloud.run/sJd2oT?m=1",
+     "status": 1,
+     "fail": 0
+    },
+    {
+     "url": "https://1mncfnfydrw2q-env-1a3vp0qNTB.service.douyincloud.run/sJd2oT?m=1",
+     "status": 1,
+     "fail": 0
+    }
+   ]
   }
  ]
 }
