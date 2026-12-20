@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797751204,
+ "generated": 1797751506,
  "quns": [
   {
    "qun": {
@@ -13,41 +13,41 @@
     {
      "codeId": 1,
      "img": "qun/101879/20261219-1-card.webp",
-     "hits": 110,
+     "hits": 112,
      "cap": 195,
-     "remain": 85,
+     "remain": 83,
      "alive": true
     },
     {
      "codeId": 2,
      "img": "qun/101879/20261219-2-card.webp",
-     "hits": 110,
+     "hits": 112,
      "cap": 195,
-     "remain": 85,
+     "remain": 83,
      "alive": true
     },
     {
      "codeId": 3,
      "img": "qun/101879/20261219-3-card.webp",
-     "hits": 110,
+     "hits": 112,
      "cap": 195,
-     "remain": 85,
+     "remain": 83,
      "alive": true
     },
     {
      "codeId": 4,
      "img": "qun/101879/20261219-4-card.webp",
-     "hits": 109,
+     "hits": 112,
      "cap": 195,
-     "remain": 86,
+     "remain": 83,
      "alive": true
     },
     {
      "codeId": 5,
      "img": "qun/101879/20261219-5-card.webp",
-     "hits": 109,
+     "hits": 111,
      "cap": 195,
-     "remain": 86,
+     "remain": 84,
      "alive": true
     }
    ],
@@ -110,6 +110,17 @@
      "fail": 0
     }
    ]
+  },
+  {
+   "qun": {
+    "id": 108429,
+    "key": "Jd2oT",
+    "title": "广东拉面行业信息交流",
+    "kf": ""
+   },
+   "codes": [],
+   "slots": [],
+   "hosts": []
   }
  ]
 }
