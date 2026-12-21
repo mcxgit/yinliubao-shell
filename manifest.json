@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797839707,
+ "generated": 1797840007,
  "quns": [
   {
    "qun": {
@@ -140,9 +140,9 @@
     {
      "codeId": 8,
      "img": "qun/108429/20261220-8-card.webp",
-     "hits": 75,
+     "hits": 76,
      "cap": 195,
-     "remain": 120,
+     "remain": 119,
      "alive": true
     },
     {
@@ -208,7 +208,7 @@
     {
      "url": "https://1mncfnfydrw2q-env-1a3vp0qNTB.service.douyincloud.run/sJd2oT?m=1",
      "status": 1,
-     "fail": 0
+     "fail": 1
     }
    ]
   }
