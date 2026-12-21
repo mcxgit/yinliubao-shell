@@ -1,13 +1,12 @@
 {
  "code": 0,
- "generated": 1797838191,
+ "generated": 1797838507,
  "quns": [
   {
    "qun": {
     "id": 101879,
     "key": "sXlCk",
     "title": "四川拉面交流群",
-    "qc": 1,
     "kf": ""
    },
    "codes": [
@@ -117,7 +116,6 @@
     "id": 108429,
     "key": "Jd2oT",
     "title": "广东拉面行业信息交流",
-    "qc": 1,
     "kf": ""
    },
    "codes": [
