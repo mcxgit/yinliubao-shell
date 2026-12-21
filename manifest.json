@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797840007,
+ "generated": 1797840306,
  "quns": [
   {
    "qun": {
@@ -99,16 +99,6 @@
      "url": "https://1mn96r5mx4c95-env-1a3vp0qNTB.service.douyincloud.run/sXlCk?m=1",
      "status": 1,
      "fail": 0
-    },
-    {
-     "url": "https://1mnabnnke1oh0-env-1a3vp0qNTB.service.douyincloud.run/sXlCk?m=1",
-     "status": 1,
-     "fail": 0
-    },
-    {
-     "url": "https://1mncfnfydrw2q-env-1a3vp0qNTB.service.douyincloud.run/sXlCk?m=1",
-     "status": 1,
-     "fail": 0
     }
    ]
   },
@@ -199,16 +189,6 @@
      "url": "https://1mn96r5mx4c95-env-1a3vp0qNTB.service.douyincloud.run/sJd2oT?m=1",
      "status": 1,
      "fail": 0
-    },
-    {
-     "url": "https://1mnabnnke1oh0-env-1a3vp0qNTB.service.douyincloud.run/sJd2oT?m=1",
-     "status": 1,
-     "fail": 0
-    },
-    {
-     "url": "https://1mncfnfydrw2q-env-1a3vp0qNTB.service.douyincloud.run/sJd2oT?m=1",
-     "status": 1,
-     "fail": 1
     }
    ]
   }
