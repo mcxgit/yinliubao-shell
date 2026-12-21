@@ -1,6 +1,6 @@
 {
  "code": 0,
- "generated": 1797838807,
+ "generated": 1797839107,
  "quns": [
   {
    "qun": {
@@ -140,9 +140,9 @@
     {
      "codeId": 8,
      "img": "qun/108429/20261220-8-card.webp",
-     "hits": 74,
+     "hits": 75,
      "cap": 195,
-     "remain": 121,
+     "remain": 120,
      "alive": true
     },
     {
