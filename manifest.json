@@ -1,22 +1,23 @@
 {
  "code": 0,
- "generated": 1797755106,
+ "generated": 1797838191,
  "quns": [
   {
    "qun": {
     "id": 101879,
     "key": "sXlCk",
     "title": "四川拉面交流群",
+    "qc": 1,
     "kf": ""
    },
    "codes": [
     {
      "codeId": 1,
      "img": "qun/101879/20261219-1-card.webp",
-     "hits": 124,
+     "hits": 195,
      "cap": 195,
-     "remain": 71,
-     "alive": true
+     "remain": 0,
+     "alive": false
     },
     {
      "codeId": 2,
@@ -24,7 +25,7 @@
      "hits": 124,
      "cap": 195,
      "remain": 71,
-     "alive": true
+     "alive": false
     },
     {
      "codeId": 3,
@@ -32,7 +33,7 @@
      "hits": 123,
      "cap": 195,
      "remain": 72,
-     "alive": true
+     "alive": false
     },
     {
      "codeId": 4,
@@ -40,7 +41,7 @@
      "hits": 123,
      "cap": 195,
      "remain": 72,
-     "alive": true
+     "alive": false
     },
     {
      "codeId": 5,
@@ -48,7 +49,7 @@
      "hits": 123,
      "cap": 195,
      "remain": 72,
-     "alive": true
+     "alive": false
     }
    ],
    "slots": [
@@ -116,10 +117,78 @@
     "id": 108429,
     "key": "Jd2oT",
     "title": "广东拉面行业信息交流",
+    "qc": 1,
     "kf": ""
    },
-   "codes": [],
-   "slots": [],
+   "codes": [
+    {
+     "codeId": 6,
+     "img": "qun/108429/20261220-6-card.webp",
+     "hits": 75,
+     "cap": 195,
+     "remain": 120,
+     "alive": true
+    },
+    {
+     "codeId": 7,
+     "img": "qun/108429/20261220-7-card.webp",
+     "hits": 76,
+     "cap": 195,
+     "remain": 119,
+     "alive": true
+    },
+    {
+     "codeId": 8,
+     "img": "qun/108429/20261220-8-card.webp",
+     "hits": 74,
+     "cap": 195,
+     "remain": 121,
+     "alive": true
+    },
+    {
+     "codeId": 9,
+     "img": "qun/108429/20261220-9-card.webp",
+     "hits": 76,
+     "cap": 195,
+     "remain": 119,
+     "alive": true
+    },
+    {
+     "codeId": 10,
+     "img": "qun/108429/20261220-10-card.webp",
+     "hits": 74,
+     "cap": 195,
+     "remain": 121,
+     "alive": true
+    }
+   ],
+   "slots": [
+    {
+     "slot": "Jd2oT-29z8k",
+     "codeId": 6,
+     "status": 1
+    },
+    {
+     "slot": "Jd2oT-pvc7b",
+     "codeId": 7,
+     "status": 1
+    },
+    {
+     "slot": "Jd2oT-zam7z",
+     "codeId": 8,
+     "status": 1
+    },
+    {
+     "slot": "Jd2oT-nasme",
+     "codeId": 9,
+     "status": 1
+    },
+    {
+     "slot": "Jd2oT-ep2d6",
+     "codeId": 10,
+     "status": 1
+    }
+   ],
    "hosts": [
     {
      "url": "https://daagpsf0g1h9g.cfc-execute.bj.baidubce.com/sJd2oT?m=1",
